@@ -1,6 +1,6 @@
 module github.com/felipefrizzo/brazilian-zipcode-api
 
-go 1.24.2
+go 1.25.0
 
 require (
 	github.com/julienschmidt/httprouter v1.3.0
@@ -26,7 +26,7 @@ require (
 	github.com/subosito/gotenv v1.6.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/sys v0.32.0 // indirect
-	golang.org/x/text v0.24.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20200227125254-8fa46927fb4f // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
